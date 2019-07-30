@@ -14,6 +14,15 @@ nc cid 25956
 install http://yoursite.com:80/yourimage.img
 ```
 
+If it worked, you will receive message "file not served". This is correct. 
+
+Now you can ssh to CID and watch the update run
+
+```bash
+ssh tesla1@cid
+tail -f /var/log/syslog | grep "cid-updater"
+```
+
 # Redeploy
 
 This command will clear any pending / staged update and install whatever version your car currently has (not staged version)
