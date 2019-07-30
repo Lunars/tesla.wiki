@@ -1,8 +1,17 @@
 # Access cid-updater
 
 ```bash
-ssh tesla1@cid
+# Connect to the same network via LAN (diag port, or CID fakra port), or ssh into CID
 nc cid 25956
+```
+
+# Install
+
+Must add port 80, and be on http, not ssl
+
+```bash
+nc cid 25956
+install http://yoursite.com:80/yourimage.img
 ```
 
 # Redeploy
