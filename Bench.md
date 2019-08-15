@@ -5,7 +5,7 @@
 ![](https://teslamotorsclub.com/tmc/attachments/mcu_ic_harness-jpg.384851/)
 ![](https://media.discordapp.net/attachments/591289347655860229/603601934544535565/IMG_9601.JPG)
 ![](https://media.discordapp.net/attachments/591289347655860229/603703850049994765/image0-12.jpg)
-![](https://media.discordapp.net/attachments/591289347655860229/603598293045608458/image0.jpg)
+
 ### Connectors
 #### MCU power connectors were these:
 #### Connector X425:
