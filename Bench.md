@@ -7,13 +7,18 @@
 ![](https://media.discordapp.net/attachments/591289347655860229/603703850049994765/image0-12.jpg)
 ![](https://media.discordapp.net/attachments/591289347655860229/603598293045608458/image0.jpg)
 ### Connectors
-MCU power connectors were these:
-[31372-1000 Molex | Mouser](https://www.mouser.com/ProductDetail/538-31372-1000)
-[31372-1100 Molex | Mouser](https://www.mouser.com/ProductDetail/538-31372-1100)
+#### MCU power connectors were these:
+#### Connector X425:
+* [31372-1000 Molex | Mouser](https://www.mouser.com/ProductDetail/538-31372-1000)
+* molex_31372-1000 Color: Black
+* pin 9 and 10 are GND (to PC PSU Black)
+#### Connector X426:
+* [31372-1100 Molex | Mouser](https://www.mouser.com/ProductDetail/538-31372-1100)
+* molex_31372-1100 Color: LightGray
+* pin 7 and 8 are 12V (to PC PSU Yellow)
 
-With these pins (for power):
-[1326030-2 (Loose Piece) TE Connectivity | Mouser](https://www.mouser.com/ProductDetail/571-1326030-2-LP)
-
+#### With these pins (for power):
+* [1326030-2 (Loose Piece) TE Connectivity | Mouser](https://www.mouser.com/ProductDetail/571-1326030-2-LP)
 
 When you want to connect the Instrument Cluster (IC) as well you need the following:
 ```
