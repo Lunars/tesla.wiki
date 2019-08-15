@@ -6,7 +6,6 @@
 ![](https://media.discordapp.net/attachments/591289347655860229/603601934544535565/IMG_9601.JPG)
 ![](https://media.discordapp.net/attachments/591289347655860229/603703850049994765/image0-12.jpg)
 ![](https://media.discordapp.net/attachments/591289347655860229/603598293045608458/image0.jpg)
-![](https://media.discordapp.net/attachments/591289347655860229/603439776875413525/unknown.png)
 ### Connectors
 MCU power connectors were these:
 [31372-1000 Molex | Mouser](https://www.mouser.com/ProductDetail/538-31372-1000)
