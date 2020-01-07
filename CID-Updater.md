@@ -16,11 +16,25 @@ install http://yoursite.com:80/yourimage.img
 
 If it worked, you will receive message "file not served". This is correct. 
 
+Once this is done downloading, you should receive an update notification. To finish installing the update, run
+
+```bash
+nc cid 25956
+gostaged
+```
+
 Now you can ssh to CID and watch the update run
 
 ```bash
 ssh tesla1@cid
 tail -f /var/log/syslog | grep "cid-updater"
+
+# Or
+
+ssh tesla1@cid
+sudo su
+nc cid 25956
+watch
 ```
 
 # Redeploy
