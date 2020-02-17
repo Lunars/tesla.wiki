@@ -20,13 +20,13 @@ The manual longer method
 
 ```bash
 # download the settings
-gwxfer gw:/internal.dat ~/i.d
+gwxfer gw:/internal.dat i.d
 
 # make your modifications
-nano ~/i.d
+nano i.d
 
 # upload the settings
-gwxfer ~/i.d gw:/internal.dat 
+gwxfer i.d gw:/internal.dat 
 
 # apply the settings
 emit-reboot-gateway
