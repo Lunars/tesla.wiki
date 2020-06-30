@@ -219,6 +219,12 @@ Use with `exterior` option
 #### tpmsType
 #### tractionControlType
 #### twelveVBatteryType
+```
+0: Exide
+1: C&D
+2: C&D Nano
+3: Atlas BX (model X)
+```
 #### w025_easMia
 #### w027_epbMia
 #### w037_espMia
