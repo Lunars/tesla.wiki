@@ -182,6 +182,9 @@ Use with `exterior` option
 #### parkAssistInstalled
 #### parkSensorGeometryType
 #### performanceAddOn
+```
+1: Enable Ludicrous
+```
 #### performanceConfig
 #### performanceLock
 #### powerLiftGate
@@ -224,6 +227,7 @@ Use with `exterior` option
 1: C&D
 2: C&D Nano
 3: Atlas BX (model X)
+5: New Exide 
 ```
 #### w025_easMia
 #### w027_epbMia
