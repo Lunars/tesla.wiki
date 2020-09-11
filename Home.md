@@ -6,4 +6,5 @@ Default hosts file, good to have
 192.168.90.100 cid
 192.168.90.101 ic
 192.168.90.102 gw
+192.168.90.103 ape
 ```
