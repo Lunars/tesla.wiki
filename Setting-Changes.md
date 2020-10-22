@@ -227,6 +227,7 @@ Use with `exterior` option
 1: C&D
 2: C&D Nano
 3: Atlas BX (model X)
+4: C&D DCS33-UNCR
 5: New Exide 
 ```
 #### w025_easMia
