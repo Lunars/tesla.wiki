@@ -3,6 +3,9 @@
 ```bash
 # Connect to the same network via LAN (diag port, or CID fakra port), or ssh into CID
 nc cid 25956
+
+# Or if nc is missing on the system
+telnet cid 25956
 ```
 
 # Install
