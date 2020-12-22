@@ -26,7 +26,7 @@ Connector X429 (MCU side)
 molex_34729-0201 Color: LightGray
 pin 5 is CAN+
 pin 15 is CAN-
-pin 3 is WAKE
+pin 4 is WAKE
 
 Connector X434 (IC side)
 amp_1355348-1 Color: Black
